@@ -1,0 +1,12 @@
+{
+  "id": "campfireshuffle.knurl",
+  "name": "Knurl",
+  "author": "campfireshuffle",
+  "version": "0.9.0",
+  "description": "A quiet, precise light and dark theme: neutral surfaces, Geist type, and one blue accent.",
+  "homepage": "https://github.com/campfireshuffle/thymer-knurl",
+  "variants": [
+    { "id": "knurl-light", "name": "Knurl Light", "appearance": "light", "css": "light.css" },
+    { "id": "knurl-dark", "name": "Knurl Dark", "appearance": "dark", "css": "dark.css" }
+  ]
+}
