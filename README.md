@@ -1,22 +1,27 @@
 # Knurl
 
-A quiet, precise theme for [Thymer](https://thymer.com), in light and dark. Neutral surfaces, Geist type, and one blue accent.
+A light and dark theme for [Thymer](https://thymer.com), with neutral grays, the Geist typeface and a single blue accent.
 
 It's named after the fine grip pattern on a metal dial.
 
 ## Install
 
 1. In Thymer, open **Settings → Theme → Add theme → Install from URL…**
-2. Paste `https://github.com/campfireshuffle/thymer-knurl` and click **Load Theme**.
+2. Paste this address and click **Load Theme**:
+
+   ```
+   https://github.com/campfireshuffle/thymer-knurl
+   ```
+
 3. Click **Install and Use**.
 
 To follow your system, pick **Knurl Light** and **Knurl Dark** as your light and dark themes, set **Appearance** to **Auto**, and save.
 
 ## What it changes
 
-- **Color:** neutral grays for every surface and level of text. Blue appears only on things you can act on or have selected.
+- **Color:** neutral grays for surfaces and text. Blue is the only accent: it marks links, buttons, selections and focus, plus a few note details such as hashtags and the bar beside a quote.
 - **Type:** Geist for the interface and notes, Geist Mono for code. Both are embedded, so they work offline with nothing to install.
-- **Shape:** slightly rounder corners on buttons, inputs and dialogs.
+- **Shape:** corners are 8px on buttons, 6px on most inputs and 14px on dialogs.
 
 Knurl only sets the variables in Thymer's [theme documentation](https://github.com/thymerapp/thymer-plugin-sdk/tree/main/examples/themes). It has no selectors for Thymer's own elements, so app updates shouldn't break it.
 

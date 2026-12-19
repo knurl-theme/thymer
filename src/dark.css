@@ -1,8 +1,8 @@
-/* Knurl Dark. Only variables documented by Thymer, so updates to the app don't break it. */
+/* Knurl Dark. Set only variables from Thymer's theme docs, so app updates shouldn't break it. */
 html:root {
 	color-scheme: dark;
 
-	/* Surfaces: neutral graphite, lighter as they come forward. */
+	/* Surfaces: neutral graphite. The sidebar and menus are lighter than the page. */
 	--color-bg-50: #d2d2d7;
 	--color-bg-100: #aeaeb2;
 	--color-bg-150: #98989d;
@@ -18,33 +18,33 @@ html:root {
 	--color-bg-500-50: #33333680;
 	--color-bg-950-50: #0e0e0fa6;
 
-	/* Text: soft white, so long notes don't glare. */
+	/* Text: 400 is body text; 50 is for headings and emphasis. */
 	--color-text-50: #f5f5f7;
 	--color-text-100: #f5f5f7;
 	--color-text-200: #ebebef;
 	--color-text-300: #e0e0e5;
 	--color-text-400: #d6d6db;
 	--color-text-500: #b4b4b9;
-	--color-text-600: #a1a1a6;
-	--color-text-700: #98989d;
-	--color-text-800: #8e8e93;
-	--color-text-900: #636366;
+	--color-text-600: #a8a8ad;
+	--color-text-700: #a1a1a6;
+	--color-text-800: #9b9ba0;
+	--color-text-900: #85858a;
 	--color-text-950: #3a3a3c;
 
-	/* Accent. 50–300 and 500 are read as text; 400 and 600–800 sit behind white text. */
+	/* Accent. 300, 500 and 600 are read as text; 400 and 700 sit behind white text. */
 	--color-primary-50: #f0f7ff;
 	--color-primary-100: #d9ebff;
 	--color-primary-200: #a8d3ff;
 	--color-primary-300: #7cbeff;
 	--color-primary-400: #0068d1;
 	--color-primary-500: #2997ff;
-	--color-primary-600: #0071e3;
+	--color-primary-600: #2388f5;
 	--color-primary-700: #0071e3;
 	--color-primary-800: #0058b0;
 	--color-primary-900: #0b2c4f;
 	--color-primary-950: #0c2340;
 	--color-primary-400-10: #2997ff1a;
-	--color-primary-400-70: #2997ffb3;
+	--color-primary-400-70: initial; /* Unset: it drew a glow around focused inputs. */
 	--color-primary-200-50: #a8d3ff80;
 	--color-primary-950-20: #0c234099;
 	--color-primary-text-100: #ffffff;
@@ -54,7 +54,6 @@ html:root {
 	--font-mono: "Knurl Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 	--font-weight-normal: 400;
 
-	/* Components */
 	--side-bg-color: var(--color-bg-800);
 	--sidebar-bg-hover: var(--color-bg-600);
 	--link-color: var(--color-primary-500);
@@ -63,8 +62,8 @@ html:root {
 	--selection-fg: var(--color-text-50);
 	--input-border: 1px solid var(--color-bg-400);
 	--input-border-focus: 1px solid var(--color-primary-500);
-	--button-primary-bg-color: var(--color-primary-600);
-	--button-primary-border-color: var(--color-primary-600);
+	--button-primary-bg-color: var(--color-primary-700);
+	--button-primary-border-color: var(--color-primary-700);
 	--button-primary-fg-color: var(--color-primary-text-100);
 	--button-primary-bg-hover-color: var(--color-primary-400);
 	--button-primary-border-hover-color: var(--color-primary-400);

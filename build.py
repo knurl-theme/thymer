@@ -13,7 +13,10 @@ FACES = [
     ("Knurl Geist", "normal", "geist-latin-wght-normal", LATIN),
     ("Knurl Geist", "normal", "geist-latin-ext-wght-normal", LATIN_EXT),
     ("Knurl Geist", "italic", "geist-latin-wght-italic", LATIN),
+    ("Knurl Geist", "italic", "geist-latin-ext-wght-italic", LATIN_EXT),
     ("Knurl Geist Mono", "normal", "geist-mono-latin-wght-normal", LATIN),
+    ("Knurl Geist Mono", "normal", "geist-mono-latin-ext-wght-normal", LATIN_EXT),
+    ("Knurl Geist Mono", "italic", "geist-mono-latin-wght-italic", LATIN),
 ]
 
 
