@@ -5,6 +5,7 @@
   "version": "1.0.0",
   "description": "A light and dark theme with neutral grays, the Geist typeface and a single blue accent.",
   "homepage": "https://github.com/campfireshuffle/thymer-knurl",
+  "screenshot": "screenshot.png",
   "variants": [
     { "id": "knurl-light", "name": "Knurl Light", "appearance": "light", "css": "light.css" },
     { "id": "knurl-dark", "name": "Knurl Dark", "appearance": "dark", "css": "dark.css" }
