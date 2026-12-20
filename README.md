@@ -2,7 +2,12 @@
 
 Mid-century modernism for the working desk. A theme for [Thymer](https://thymer.com), in light and dark.
 
-![One Thymer note in four windows: Cobalt and Garnet in light, Copper and Malachite in dark](screenshot.png)
+<a href="https://knurl-theme.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="screenshot-dark.png">
+    <img src="screenshot.png" alt="Thymer in Knurl Cobalt">
+  </picture>
+</a>
 
 ## Install
 
