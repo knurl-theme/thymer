@@ -8,15 +8,15 @@ html:root {
 	--color-bg-150: #969696;
 	--color-bg-200: #848484;
 	--color-bg-300: #6d6d6d;
-	--color-bg-400: #40434a;
-	--color-bg-500: #30343b;
-	--color-bg-600: #262a30;
-	--color-bg-700: #1f2329;
-	--color-bg-800: #1b1e24;
-	--color-bg-900: #14171c;
-	--color-bg-950: #0c0e12;
-	--color-bg-500-50: #30343b80;
-	--color-bg-950-50: #0c0e12a6;
+	--color-bg-400: #414348;
+	--color-bg-500: #323438;
+	--color-bg-600: #282a2e;
+	--color-bg-700: #212326;
+	--color-bg-800: #1c1e21;
+	--color-bg-900: #15171a;
+	--color-bg-950: #0d0e10;
+	--color-bg-500-50: #32343880;
+	--color-bg-950-50: #0d0e10a6;
 
 	/* Text: 400 is body text; 50 is for headings and emphasis. */
 	--color-text-50: #f1f1f1;
@@ -29,7 +29,7 @@ html:root {
 	--color-text-700: #ababab;
 	--color-text-800: #9f9f9f;
 	--color-text-900: #8d8d8d;
-	--color-text-950: #383b42;
+	--color-text-950: #393b40;
 
 	/* Accent. 300, 500 and 600 are read as text; 400 and 700 sit behind white text. */
 	--color-primary-50: #eef1ff;
