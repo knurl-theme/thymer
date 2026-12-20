@@ -34,18 +34,18 @@ html:root {
 	/* Accent. 300, 500 and 600 are read as text; 400 and 700 sit behind white text. */
 	--color-primary-50: #ffeee7;
 	--color-primary-100: #ffeee7;
-	--color-primary-200: #f2ba9b;
-	--color-primary-300: #f2ba9b;
+	--color-primary-200: #ffb5a6;
+	--color-primary-300: #ffb5a6;
 	--color-primary-400: #b34600;
-	--color-primary-500: #e79f75;
-	--color-primary-600: #e79f75;
+	--color-primary-500: #ff917c;
+	--color-primary-600: #ff917c;
 	--color-primary-700: #c14c00;
 	--color-primary-800: #b34600;
 	--color-primary-900: #352118;
 	--color-primary-950: #352118;
-	--color-primary-400-10: #e79f751a;
+	--color-primary-400-10: #ff917c1a;
 	--color-primary-400-70: initial; /* Unset: it drew a glow around focused inputs. */
-	--color-primary-200-50: #f2ba9b80;
+	--color-primary-200-50: #ffb5a680;
 	--color-primary-950-20: #35211899;
 	--color-primary-text-100: #ffffff;
 
