@@ -58,7 +58,7 @@ html:root {
 	--side-bg-color: var(--color-bg-700);
 	--sidebar-bg-hover: var(--color-bg-600);
 	--link-hover-color: var(--color-primary-800);
-	--selection-bg: #ffc2c7;
+	--selection-bg: #ffc9cd;
 	--selection-fg: var(--color-text-50);
 	--input-bg-color: var(--color-bg-950);
 	--input-border: 1px solid var(--color-bg-400);
