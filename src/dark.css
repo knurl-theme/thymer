@@ -1,55 +1,55 @@
-/* Knurl Dark. Set only variables from Thymer's theme docs, so app updates shouldn't break it. */
+/* Knurl in dark. Colors come from palette.json. Only sets variables from Thymer's theme docs, so app updates shouldn't break it. */
 html:root {
 	color-scheme: dark;
 
 	/* Surfaces: neutral graphite. The sidebar and menus are lighter than the page. */
-	--color-bg-50: #d2d2d7;
-	--color-bg-100: #aeaeb2;
-	--color-bg-150: #98989d;
-	--color-bg-200: #86868b;
-	--color-bg-300: #6e6e73;
-	--color-bg-400: #424245;
-	--color-bg-500: #333336;
-	--color-bg-600: #2a2a2c;
-	--color-bg-700: #212123;
-	--color-bg-800: #1c1c1e;
-	--color-bg-900: #161617;
-	--color-bg-950: #0e0e0f;
-	--color-bg-500-50: #33333680;
-	--color-bg-950-50: #0e0e0fa6;
+	--color-bg-50: {gray-87};
+	--color-bg-100: {gray-75};
+	--color-bg-150: {gray-68};
+	--color-bg-200: {gray-62};
+	--color-bg-300: {gray-54};
+	--color-bg-400: {gray-38};
+	--color-bg-500: {gray-32};
+	--color-bg-600: {gray-28};
+	--color-bg-700: {gray-25};
+	--color-bg-800: {gray-23};
+	--color-bg-900: {gray-20};
+	--color-bg-950: {gray-16};
+	--color-bg-500-50: {gray-32}80;
+	--color-bg-950-50: {gray-16}a6;
 
 	/* Text: 400 is body text; 50 is for headings and emphasis. */
-	--color-text-50: #f5f5f7;
-	--color-text-100: #f5f5f7;
-	--color-text-200: #ebebef;
-	--color-text-300: #e0e0e5;
-	--color-text-400: #d6d6db;
-	--color-text-500: #b4b4b9;
-	--color-text-600: #a8a8ad;
-	--color-text-700: #a1a1a6;
-	--color-text-800: #9b9ba0;
-	--color-text-900: #85858a;
-	--color-text-950: #3a3a3c;
+	--color-text-50: {gray-97};
+	--color-text-100: {gray-97};
+	--color-text-200: {gray-94};
+	--color-text-300: {gray-91};
+	--color-text-400: {gray-87};
+	--color-text-500: {gray-77};
+	--color-text-600: {gray-75};
+	--color-text-700: {gray-71};
+	--color-text-800: {gray-68};
+	--color-text-900: {gray-62};
+	--color-text-950: {gray-35};
 
 	/* Accent. 300, 500 and 600 are read as text; 400 and 700 sit behind white text. */
-	--color-primary-50: #f0f7ff;
-	--color-primary-100: #d9ebff;
-	--color-primary-200: #a8d3ff;
-	--color-primary-300: #7cbeff;
-	--color-primary-400: #0068d1;
-	--color-primary-500: #2997ff;
-	--color-primary-600: #2388f5;
-	--color-primary-700: #0071e3;
-	--color-primary-800: #0058b0;
-	--color-primary-900: #0b2c4f;
-	--color-primary-950: #0c2340;
-	--color-primary-400-10: #2997ff1a;
+	--color-primary-50: {wash};
+	--color-primary-100: {wash};
+	--color-primary-200: {link-hover};
+	--color-primary-300: {link-hover};
+	--color-primary-400: {fill-hover};
+	--color-primary-500: {link};
+	--color-primary-600: {link};
+	--color-primary-700: {fill};
+	--color-primary-800: {fill-hover};
+	--color-primary-900: {tint};
+	--color-primary-950: {tint};
+	--color-primary-400-10: {link}1a;
 	--color-primary-400-70: initial; /* Unset: it drew a glow around focused inputs. */
-	--color-primary-200-50: #a8d3ff80;
-	--color-primary-950-20: #0c234099;
+	--color-primary-200-50: {link-hover}80;
+	--color-primary-950-20: {tint}99;
 	--color-primary-text-100: #ffffff;
 
-	/* Type: IBM Plex throughout, embedded by build.py so it works offline on every device. */
+	/* Type: IBM Plex throughout. build.py embeds upright text and code; the rest loads from the repository. */
 	--font-sans: "Knurl Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
 	--font-mono: "Knurl Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 	--font-weight-normal: 400;
@@ -58,7 +58,7 @@ html:root {
 	--sidebar-bg-hover: var(--color-bg-600);
 	--link-color: var(--color-primary-500);
 	--link-hover-color: var(--color-primary-300);
-	--selection-bg: #1f4b7a;
+	--selection-bg: {mark};
 	--selection-fg: var(--color-text-50);
 	--input-border: 1px solid var(--color-bg-400);
 	--input-border-focus: 1px solid var(--color-primary-500);
