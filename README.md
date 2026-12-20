@@ -1,6 +1,6 @@
 # Knurl
 
-A quiet theme for [Thymer](https://thymer.com), in light and dark, set in IBM Plex.
+Mid-century modernism for the working desk. A theme for [Thymer](https://thymer.com), in light and dark.
 
 ![The same Thymer note in Knurl Light and Knurl Dark](screenshot.png)
 

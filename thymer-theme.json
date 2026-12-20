@@ -2,9 +2,8 @@
   "id": "campfireshuffle.knurl",
   "name": "Knurl",
   "author": "campfireshuffle",
-  "version": "1.2.1",
-  "description": "A quiet theme for light and dark, set in IBM Plex.",
-  "homepage": "https://github.com/campfireshuffle/thymer-knurl",
+  "version": "1.2.2",
+  "description": "Mid-century modernism for the working desk.",
   "screenshot": "screenshot.png",
   "variants": [
     { "id": "knurl-light", "name": "Knurl Light", "appearance": "light", "css": "light.css" },
