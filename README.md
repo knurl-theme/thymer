@@ -1,6 +1,6 @@
 # Knurl
 
-A theme for [Thymer](https://thymer.com), in light and dark. Neutral grays, IBM Plex, and a single blue.
+A quiet theme for [Thymer](https://thymer.com), in light and dark, set in IBM Plex.
 
 ![The same Thymer note in Knurl Light and Knurl Dark](screenshot.png)
 
@@ -17,7 +17,7 @@ To follow your system, choose Knurl Light and Knurl Dark, then set **Appearance*
 ## Details
 
 - **Color.** Gray for surfaces and text. Blue for links, selection and focus.
-- **Type.** IBM Plex Sans and IBM Plex Mono, embedded. Headings stop at semibold.
+- **Type.** IBM Plex Sans and IBM Plex Mono, embedded. Headings stay lighter than bold.
 - **Updates.** Knurl sets only the variables in Thymer's [theme documentation](https://github.com/thymerapp/thymer-plugin-sdk/tree/main/examples/themes), so it should hold up as the app changes.
 
 ## Develop
