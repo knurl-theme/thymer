@@ -22,7 +22,7 @@ Choose a light and a dark theme. To follow your system, set **Appearance** to **
 
 ## Develop
 
-Edit the files in `src`, run `python3 build.py`, and raise `version` in `thymer-theme.json`. To change a color, edit the [palette](https://github.com/knurl-theme/palette) and copy its `palette.json` here.
+Edit the files in `src` and run `python3 build.py`. The colors come from the [Knurl palette](https://github.com/knurl-theme/palette), so change them there. GitHub rebuilds the theme from the palette, raises the version and publishes the release.
 
 ## License
 
