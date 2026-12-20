@@ -1,4 +1,4 @@
-# Knurl
+# Knurl for Thymer
 
 Mid-century modernism for the working desk. A theme for [Thymer](https://thymer.com), in light and dark.
 
