@@ -53,8 +53,8 @@ for accent, modes in palette["accent"].items():
         colors = grays | {role: color["hex"] for role, color in roles.items()}
         css = re.sub(r"\{([a-z0-9-]+)\}", lambda match: colors[match[1]], (ROOT / "src" / f"{mode}.css").read_text())
         css += "\n" + faces
-        # Cobalt keeps the ids and files from before there were accents, so installed themes carry on.
-        suffix = mode if accent == "cobalt" else f"{accent}-{mode}"
+        # Poster takes the ids and files from before there were accents, so installed themes carry on.
+        suffix = mode if accent == "poster" else f"{accent}-{mode}"
         (ROOT / f"{suffix}.css").write_text(css)
         total += len(css.encode())
         variants.append(

@@ -1,75 +1,72 @@
-/* Knurl in light. Colors come from palette.json. Only sets variables from Thymer's theme docs, so app updates shouldn't break it. */
+/* Knurl in dark. Colors come from palette.json. Only sets variables from Thymer's theme docs, so app updates shouldn't break it. */
 html:root {
-	color-scheme: light;
+	color-scheme: dark;
 
-	/* Surfaces: a white page inside a pale gray frame. */
-	--color-bg-50: #6e6e73;
-	--color-bg-100: #85858b;
-	--color-bg-150: #8e8e94;
-	--color-bg-200: #a1a1a6;
-	--color-bg-300: #babac0;
-	--color-bg-400: #d3d3d9;
-	--color-bg-500: #ebebee;
-	--color-bg-600: #eeeef1;
-	--color-bg-700: #f5f5f7;
-	--color-bg-800: #fcfcfc;
-	--color-bg-900: #ffffff;
-	--color-bg-950: #ffffff;
-	--color-bg-500-50: #ebebee80;
-	--color-bg-950-50: #ffffff80;
+	/* Surfaces: neutral graphite. The sidebar and menus are lighter than the page. */
+	--color-bg-50: #cbced0;
+	--color-bg-100: #a6a9ab;
+	--color-bg-150: #919496;
+	--color-bg-200: #808284;
+	--color-bg-300: #696b6d;
+	--color-bg-400: #434648;
+	--color-bg-500: #333739;
+	--color-bg-600: #292d2f;
+	--color-bg-700: #222528;
+	--color-bg-800: #1e2123;
+	--color-bg-900: #171a1c;
+	--color-bg-950: #0f1112;
+	--color-bg-500-50: #33373980;
+	--color-bg-950-50: #0f1112a6;
 
-	/* Text: hierarchy comes from gray value, never from hue. */
-	--color-text-50: #1d1d1f;
-	--color-text-100: #1d1d1f;
-	--color-text-200: #212123;
-	--color-text-300: #29292b;
-	--color-text-400: #323235;
-	--color-text-500: #525256;
-	--color-text-600: #5d5d62;
-	--color-text-700: #636368;
-	--color-text-800: #636368;
-	--color-text-900: #747479;
-	--color-text-950: #d3d3d9;
+	/* Text: 400 is body text; 50 is for headings and emphasis. */
+	--color-text-50: #ebeef0;
+	--color-text-100: #ebeef0;
+	--color-text-200: #e2e4e6;
+	--color-text-300: #d8dbdd;
+	--color-text-400: #cbced0;
+	--color-text-500: #acafb1;
+	--color-text-600: #acafb1;
+	--color-text-700: #a6a9ab;
+	--color-text-800: #9a9d9f;
+	--color-text-900: #888b8d;
+	--color-text-950: #3b3e40;
 
-	/* Accent. 300 fills the selected row, behind dark text, so it stays pale. 400–600 sit behind
-	   white text; 700 and 800 color links. The rest are tints. */
-	--color-primary-50: #fff8f5;
-	--color-primary-100: #ffefe7;
-	--color-primary-200: #fedfd0;
-	--color-primary-300: #fedfd0;
-	--color-primary-400: #b34d01;
-	--color-primary-500: #be5611;
-	--color-primary-600: #b34d01;
-	--color-primary-700: #aa4900;
-	--color-primary-800: #943f00;
-	--color-primary-900: #fedfd0;
-	--color-primary-950: #ffefe7;
-	--color-primary-400-10: #be56111a;
-	--color-primary-400-70: #be5611b3;
-	--color-primary-200-50: #fedfd080;
-	--color-primary-950-20: #ffefe733;
-	--color-primary-text-100: #1d1d1f;
+	/* Accent. 300, 500 and 600 are read as text; 400 and 700 sit behind white text. */
+	--color-primary-50: #faf1e1;
+	--color-primary-100: #faf1e1;
+	--color-primary-200: #dfc47b;
+	--color-primary-300: #dfc47b;
+	--color-primary-400: #905a00;
+	--color-primary-500: #d0ac40;
+	--color-primary-600: #d0ac40;
+	--color-primary-700: #9a620a;
+	--color-primary-800: #905a00;
+	--color-primary-900: #2f2511;
+	--color-primary-950: #2f2511;
+	--color-primary-400-10: #d0ac401a;
+	--color-primary-400-70: initial; /* Unset: it drew a glow around focused inputs. */
+	--color-primary-200-50: #dfc47b80;
+	--color-primary-950-20: #2f251199;
+	--color-primary-text-100: #ffffff;
 
 	/* Type: IBM Plex throughout. build.py embeds upright text and code; the rest loads from the repository. */
 	--font-sans: "Knurl Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
 	--font-mono: "Knurl Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 	--font-weight-normal: 400;
 
-	--side-bg-color: var(--color-bg-700);
+	--side-bg-color: var(--color-bg-800);
 	--sidebar-bg-hover: var(--color-bg-600);
-	--link-hover-color: var(--color-primary-800);
-	--selection-bg: #ffcfb8;
+	--link-color: var(--color-primary-500);
+	--link-hover-color: var(--color-primary-300);
+	--selection-bg: #413319;
 	--selection-fg: var(--color-text-50);
-	--input-bg-color: var(--color-bg-950);
 	--input-border: 1px solid var(--color-bg-400);
 	--input-border-focus: 1px solid var(--color-primary-500);
-	--button-primary-bg-color: var(--color-primary-500);
-	--button-primary-border-color: var(--color-primary-500);
-	--button-primary-fg-color: #ffffff;
+	--button-primary-bg-color: var(--color-primary-700);
+	--button-primary-border-color: var(--color-primary-700);
+	--button-primary-fg-color: var(--color-primary-text-100);
 	--button-primary-bg-hover-color: var(--color-primary-400);
 	--button-primary-border-hover-color: var(--color-primary-400);
-	--divider-color: rgba(0, 0, 0, 0.08);
-	--thin-divider-color: rgba(0, 0, 0, 0.08);
 
 	--radius-normal: 6px;
 	--button-radius: 8px;

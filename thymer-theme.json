@@ -8,51 +8,51 @@
   "variants": [
     {
       "id": "knurl-light",
-      "name": "Knurl Cobalt Light",
+      "name": "Knurl Poster Light",
       "appearance": "light",
       "css": "light.css"
     },
     {
       "id": "knurl-dark",
-      "name": "Knurl Cobalt Dark",
+      "name": "Knurl Poster Dark",
       "appearance": "dark",
       "css": "dark.css"
     },
     {
-      "id": "knurl-copper-light",
-      "name": "Knurl Copper Light",
+      "id": "knurl-brass-light",
+      "name": "Knurl Brass Light",
       "appearance": "light",
-      "css": "copper-light.css"
+      "css": "brass-light.css"
     },
     {
-      "id": "knurl-copper-dark",
-      "name": "Knurl Copper Dark",
+      "id": "knurl-brass-dark",
+      "name": "Knurl Brass Dark",
       "appearance": "dark",
-      "css": "copper-dark.css"
+      "css": "brass-dark.css"
     },
     {
-      "id": "knurl-garnet-light",
-      "name": "Knurl Garnet Light",
+      "id": "knurl-enamel-light",
+      "name": "Knurl Enamel Light",
       "appearance": "light",
-      "css": "garnet-light.css"
+      "css": "enamel-light.css"
     },
     {
-      "id": "knurl-garnet-dark",
-      "name": "Knurl Garnet Dark",
+      "id": "knurl-enamel-dark",
+      "name": "Knurl Enamel Dark",
       "appearance": "dark",
-      "css": "garnet-dark.css"
+      "css": "enamel-dark.css"
     },
     {
-      "id": "knurl-malachite-light",
-      "name": "Knurl Malachite Light",
+      "id": "knurl-patina-light",
+      "name": "Knurl Patina Light",
       "appearance": "light",
-      "css": "malachite-light.css"
+      "css": "patina-light.css"
     },
     {
-      "id": "knurl-malachite-dark",
-      "name": "Knurl Malachite Dark",
+      "id": "knurl-patina-dark",
+      "name": "Knurl Patina Dark",
       "appearance": "dark",
-      "css": "malachite-dark.css"
+      "css": "patina-dark.css"
     }
   ]
 }
