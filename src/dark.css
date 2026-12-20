@@ -49,9 +49,9 @@ html:root {
 	--color-primary-950-20: #0c234099;
 	--color-primary-text-100: #ffffff;
 
-	/* Type: Geist throughout, embedded by build.py so it works offline on every device. */
-	--font-sans: "Knurl Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-	--font-mono: "Knurl Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	/* Type: IBM Plex throughout, embedded by build.py so it works offline on every device. */
+	--font-sans: "Knurl Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+	--font-mono: "Knurl Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 	--font-weight-normal: 400;
 
 	--side-bg-color: var(--color-bg-800);

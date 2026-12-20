@@ -1,6 +1,6 @@
 # Knurl
 
-A theme for [Thymer](https://thymer.com), in light and dark. Neutral grays, Geist, and a single blue.
+A theme for [Thymer](https://thymer.com), in light and dark. Neutral grays, IBM Plex, and a single blue.
 
 ![The same Thymer note in Knurl Light and Knurl Dark](screenshot.png)
 
@@ -17,7 +17,7 @@ To follow your system, choose Knurl Light and Knurl Dark, then set **Appearance*
 ## Details
 
 - **Color.** Gray for surfaces and text. Blue for links, selection and focus.
-- **Type.** Geist and Geist Mono, embedded. Headings stop at semibold.
+- **Type.** IBM Plex Sans and IBM Plex Mono, embedded. Headings stop at semibold.
 - **Updates.** Knurl sets only the variables in Thymer's [theme documentation](https://github.com/thymerapp/thymer-plugin-sdk/tree/main/examples/themes), so it should hold up as the app changes.
 
 ## Develop
@@ -26,4 +26,4 @@ Edit the files in `src`, run `python3 build.py`, and raise `version` in `thymer-
 
 ## License
 
-[MIT](LICENSE). Geist is by Vercel, under the [SIL Open Font License](fonts/OFL.txt).
+[MIT](LICENSE). IBM Plex is by IBM, under the [SIL Open Font License](fonts/OFL.txt).

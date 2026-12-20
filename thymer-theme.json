@@ -2,8 +2,8 @@
   "id": "campfireshuffle.knurl",
   "name": "Knurl",
   "author": "campfireshuffle",
-  "version": "1.1.0",
-  "description": "Neutral grays, Geist, and a single blue. Light and dark.",
+  "version": "1.2.0",
+  "description": "Neutral grays, IBM Plex, and a single blue. Light and dark.",
   "homepage": "https://github.com/campfireshuffle/thymer-knurl",
   "screenshot": "screenshot.png",
   "variants": [

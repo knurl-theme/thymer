@@ -11,21 +11,23 @@ MAX_WEIGHT = 600  # Thymer asks for 700 in titles, headings and bold; the browse
 LATIN = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
 LATIN_EXT = "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
 
+# IBM Plex Sans and Mono, cut to Latin. Their license reserves the name "Plex", so the copies are renamed.
 FACES = [
-    ("Knurl Geist", "normal", "geist-latin-wght-normal", LATIN),
-    ("Knurl Geist", "normal", "geist-latin-ext-wght-normal", LATIN_EXT),
-    ("Knurl Geist", "italic", "geist-latin-wght-italic", LATIN),
-    ("Knurl Geist", "italic", "geist-latin-ext-wght-italic", LATIN_EXT),
-    ("Knurl Geist Mono", "normal", "geist-mono-latin-wght-normal", LATIN),
-    ("Knurl Geist Mono", "normal", "geist-mono-latin-ext-wght-normal", LATIN_EXT),
-    ("Knurl Geist Mono", "italic", "geist-mono-latin-wght-italic", LATIN),
+    ("Knurl Sans", "normal", f"100 {MAX_WEIGHT}", "knurl-sans-latin", LATIN),
+    ("Knurl Sans", "normal", f"100 {MAX_WEIGHT}", "knurl-sans-latin-ext", LATIN_EXT),
+    ("Knurl Sans", "italic", f"100 {MAX_WEIGHT}", "knurl-sans-italic-latin", LATIN),
+    ("Knurl Sans", "italic", f"100 {MAX_WEIGHT}", "knurl-sans-italic-latin-ext", LATIN_EXT),
+    ("Knurl Mono", "normal", "400", "knurl-mono-latin", LATIN),
+    ("Knurl Mono", "normal", "400", "knurl-mono-latin-ext", LATIN_EXT),
+    ("Knurl Mono", "normal", f"{MAX_WEIGHT}", "knurl-mono-semibold-latin", LATIN),
+    ("Knurl Mono", "italic", "400", "knurl-mono-italic-latin", LATIN),
 ]
 
 
-def font_face(family, style, file, unicode_range):
+def font_face(family, style, weight, file, unicode_range):
     data = base64.b64encode((ROOT / "fonts" / f"{file}.woff2").read_bytes()).decode()
     return (
-        f'@font-face {{\n\tfont-family: "{family}";\n\tfont-style: {style};\n\tfont-weight: 100 {MAX_WEIGHT};\n'
+        f'@font-face {{\n\tfont-family: "{family}";\n\tfont-style: {style};\n\tfont-weight: {weight};\n'
         f"\tfont-display: swap;\n\tunicode-range: {unicode_range};\n"
         f'\tsrc: url("data:font/woff2;base64,{data}") format("woff2");\n}}\n'
     )
