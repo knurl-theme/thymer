@@ -3,49 +3,49 @@ html:root {
 	color-scheme: dark;
 
 	/* Surfaces: neutral graphite. The sidebar and menus are lighter than the page. */
-	--color-bg-50: #cbced0;
-	--color-bg-100: #a6a9ab;
-	--color-bg-150: #919496;
-	--color-bg-200: #808284;
-	--color-bg-300: #696b6d;
-	--color-bg-400: #434648;
-	--color-bg-500: #333739;
-	--color-bg-600: #292d2f;
-	--color-bg-700: #222528;
-	--color-bg-800: #1e2123;
-	--color-bg-900: #171a1c;
-	--color-bg-950: #0f1112;
-	--color-bg-500-50: #33373980;
-	--color-bg-950-50: #0f1112a6;
+	--color-bg-50: #d4d4d4;
+	--color-bg-100: #aeaeae;
+	--color-bg-150: #989898;
+	--color-bg-200: #868686;
+	--color-bg-300: #6f6f6f;
+	--color-bg-400: #4c4c4c;
+	--color-bg-500: #3d3d3d;
+	--color-bg-600: #333333;
+	--color-bg-700: #2c2c2c;
+	--color-bg-800: #272727;
+	--color-bg-900: #202020;
+	--color-bg-950: #181818;
+	--color-bg-500-50: #3d3d3d80;
+	--color-bg-950-50: #181818a6;
 
 	/* Text: 400 is body text; 50 is for headings and emphasis. */
-	--color-text-50: #ebeef0;
-	--color-text-100: #ebeef0;
-	--color-text-200: #e2e4e6;
-	--color-text-300: #d8dbdd;
-	--color-text-400: #cbced0;
-	--color-text-500: #acafb1;
-	--color-text-600: #acafb1;
-	--color-text-700: #a6a9ab;
-	--color-text-800: #9a9d9f;
-	--color-text-900: #888b8d;
-	--color-text-950: #3b3e40;
+	--color-text-50: #f5f5f5;
+	--color-text-100: #f5f5f5;
+	--color-text-200: #ebebeb;
+	--color-text-300: #e1e1e1;
+	--color-text-400: #d4d4d4;
+	--color-text-500: #b4b4b4;
+	--color-text-600: #b4b4b4;
+	--color-text-700: #aeaeae;
+	--color-text-800: #a1a1a1;
+	--color-text-900: #8f8f8f;
+	--color-text-950: #444444;
 
 	/* Accent. 300, 500 and 600 are read as text; 400 and 700 sit behind white text. */
 	--color-primary-50: #faf1e1;
 	--color-primary-100: #faf1e1;
-	--color-primary-200: #dfc47b;
-	--color-primary-300: #dfc47b;
-	--color-primary-400: #905a00;
-	--color-primary-500: #d0ac40;
-	--color-primary-600: #d0ac40;
-	--color-primary-700: #9a620a;
-	--color-primary-800: #905a00;
+	--color-primary-200: #e3c267;
+	--color-primary-300: #e3c267;
+	--color-primary-400: #985f01;
+	--color-primary-500: #d5a901;
+	--color-primary-600: #d5a901;
+	--color-primary-700: #a16812;
+	--color-primary-800: #985f01;
 	--color-primary-900: #2f2511;
 	--color-primary-950: #2f2511;
-	--color-primary-400-10: #d0ac401a;
+	--color-primary-400-10: #d5a9011a;
 	--color-primary-400-70: initial; /* Unset: it drew a glow around focused inputs. */
-	--color-primary-200-50: #dfc47b80;
+	--color-primary-200-50: #e3c26780;
 	--color-primary-950-20: #2f251199;
 	--color-primary-text-100: #ffffff;
 
