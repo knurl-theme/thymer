@@ -4,8 +4,6 @@ A theme for [Thymer](https://thymer.com), in light and dark. Neutral grays, Geis
 
 ![The same Thymer note in Knurl Light and Knurl Dark](screenshot.png)
 
-Named for the fine grip cut into a metal dial.
-
 ## Install
 
 In Thymer, go to **Settings → Theme → Add theme → Install from URL…** and paste:
