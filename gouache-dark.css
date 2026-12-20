@@ -4,48 +4,48 @@ html:root {
 
 	/* Surfaces: neutral graphite. The sidebar and menus are lighter than the page. */
 	--color-bg-50: #cccece;
-	--color-bg-100: #a7a9a9;
-	--color-bg-150: #929494;
-	--color-bg-200: #818282;
-	--color-bg-300: #6a6c6c;
-	--color-bg-400: #424745;
-	--color-bg-500: #323836;
-	--color-bg-600: #292e2c;
-	--color-bg-700: #222725;
-	--color-bg-800: #1d2220;
-	--color-bg-900: #171b19;
-	--color-bg-950: #0f1210;
-	--color-bg-500-50: #32383680;
-	--color-bg-950-50: #0f1210a6;
+	--color-bg-100: #a6a9a9;
+	--color-bg-150: #919494;
+	--color-bg-200: #808282;
+	--color-bg-300: #696c6c;
+	--color-bg-400: #414746;
+	--color-bg-500: #313837;
+	--color-bg-600: #282e2d;
+	--color-bg-700: #212726;
+	--color-bg-800: #1c2221;
+	--color-bg-900: #161b1a;
+	--color-bg-950: #0e1211;
+	--color-bg-500-50: #31383780;
+	--color-bg-950-50: #0e1211a6;
 
 	/* Text: 400 is body text; 50 is for headings and emphasis. */
-	--color-text-50: #eceeee;
-	--color-text-100: #eceeee;
-	--color-text-200: #e3e5e5;
-	--color-text-300: #d9dbdb;
+	--color-text-50: #ebeeee;
+	--color-text-100: #ebeeee;
+	--color-text-200: #e2e5e5;
+	--color-text-300: #d8dbdb;
 	--color-text-400: #cccece;
-	--color-text-500: #adafaf;
-	--color-text-600: #adafaf;
-	--color-text-700: #a7a9a9;
-	--color-text-800: #9b9d9d;
+	--color-text-500: #acafaf;
+	--color-text-600: #acafaf;
+	--color-text-700: #a6a9a9;
+	--color-text-800: #9a9d9d;
 	--color-text-900: #898b8b;
-	--color-text-950: #3a3f3d;
+	--color-text-950: #393f3e;
 
 	/* Accent. 300, 500 and 600 are read as text; 400 and 700 sit behind white text. */
-	--color-primary-50: #e3f7f2;
-	--color-primary-100: #e3f7f2;
-	--color-primary-200: #78d1cb;
-	--color-primary-300: #78d1cb;
+	--color-primary-50: #e3f7f1;
+	--color-primary-100: #e3f7f1;
+	--color-primary-200: #94d0cb;
+	--color-primary-300: #94d0cb;
 	--color-primary-400: #006b5e;
-	--color-primary-500: #32c0b9;
-	--color-primary-600: #32c0b9;
+	--color-primary-500: #69beb8;
+	--color-primary-600: #69beb8;
 	--color-primary-700: #057567;
 	--color-primary-800: #006b5e;
 	--color-primary-900: #102c26;
 	--color-primary-950: #102c26;
-	--color-primary-400-10: #32c0b91a;
+	--color-primary-400-10: #69beb81a;
 	--color-primary-400-70: initial; /* Unset: it drew a glow around focused inputs. */
-	--color-primary-200-50: #78d1cb80;
+	--color-primary-200-50: #94d0cb80;
 	--color-primary-950-20: #102c2699;
 	--color-primary-text-100: #ffffff;
 
@@ -58,7 +58,7 @@ html:root {
 	--sidebar-bg-hover: var(--color-bg-600);
 	--link-color: var(--color-primary-500);
 	--link-hover-color: var(--color-primary-300);
-	--selection-bg: #153a33;
+	--selection-bg: #153a32;
 	--selection-fg: var(--color-text-50);
 	--input-border: 1px solid var(--color-bg-400);
 	--input-border-focus: 1px solid var(--color-primary-500);

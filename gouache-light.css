@@ -3,32 +3,32 @@ html:root {
 	color-scheme: light;
 
 	/* Surfaces: a white page inside a pale gray frame. */
-	--color-bg-50: #6a6c6c;
-	--color-bg-100: #818282;
+	--color-bg-50: #696c6c;
+	--color-bg-100: #808282;
 	--color-bg-150: #898b8b;
-	--color-bg-200: #9b9d9d;
-	--color-bg-300: #b4b5b5;
+	--color-bg-200: #9a9d9d;
+	--color-bg-300: #b3b5b5;
 	--color-bg-400: #cccece;
-	--color-bg-500: #e3e5e5;
-	--color-bg-600: #e6e8e8;
-	--color-bg-700: #eceeee;
-	--color-bg-800: #f3f5f5;
-	--color-bg-900: #f6f8f8;
-	--color-bg-950: #f6f8f8;
-	--color-bg-500-50: #e3e5e580;
-	--color-bg-950-50: #f6f8f880;
+	--color-bg-500: #e2e5e5;
+	--color-bg-600: #e5e8e8;
+	--color-bg-700: #ebeeee;
+	--color-bg-800: #f2f5f5;
+	--color-bg-900: #f5f8f8;
+	--color-bg-950: #f5f8f8;
+	--color-bg-500-50: #e2e5e580;
+	--color-bg-950-50: #f5f8f880;
 
 	/* Text: hierarchy comes from gray value, never from hue. */
-	--color-text-50: #1d2220;
-	--color-text-100: #1d2220;
-	--color-text-200: #222725;
-	--color-text-300: #292e2c;
-	--color-text-400: #323836;
-	--color-text-500: #515755;
-	--color-text-600: #5c6260;
-	--color-text-700: #5f6060;
-	--color-text-800: #5f6060;
-	--color-text-900: #707171;
+	--color-text-50: #1c2221;
+	--color-text-100: #1c2221;
+	--color-text-200: #212726;
+	--color-text-300: #282e2d;
+	--color-text-400: #313837;
+	--color-text-500: #505756;
+	--color-text-600: #5b6261;
+	--color-text-700: #5e6060;
+	--color-text-800: #5e6060;
+	--color-text-900: #6f7171;
 	--color-text-950: #cccece;
 
 	/* Accent. 300 fills the selected row, behind dark text, so it stays pale. 400–600 sit behind
@@ -40,15 +40,15 @@ html:root {
 	--color-primary-400: #006b5e;
 	--color-primary-500: #057567;
 	--color-primary-600: #006b5e;
-	--color-primary-700: #006965;
-	--color-primary-800: #005956;
+	--color-primary-700: #026864;
+	--color-primary-800: #005855;
 	--color-primary-900: #cce6e0;
 	--color-primary-950: #e9f6f3;
 	--color-primary-400-10: #0575671a;
 	--color-primary-400-70: #057567b3;
 	--color-primary-200-50: #cce6e080;
 	--color-primary-950-20: #e9f6f333;
-	--color-primary-text-100: #1d2220;
+	--color-primary-text-100: #1c2221;
 
 	/* Type: IBM Plex throughout. build.py embeds upright text and code; the rest loads from the repository. */
 	--font-sans: "Knurl Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;

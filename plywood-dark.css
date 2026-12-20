@@ -3,50 +3,50 @@ html:root {
 	color-scheme: dark;
 
 	/* Surfaces: neutral graphite. The sidebar and menus are lighter than the page. */
-	--color-bg-50: #cfcdcc;
-	--color-bg-100: #aaa8a6;
-	--color-bg-150: #959391;
-	--color-bg-200: #838180;
-	--color-bg-300: #6c6b69;
-	--color-bg-400: #474541;
-	--color-bg-500: #383632;
-	--color-bg-600: #2e2c28;
-	--color-bg-700: #272521;
-	--color-bg-800: #22201d;
-	--color-bg-900: #1b1916;
-	--color-bg-950: #12100e;
-	--color-bg-500-50: #38363280;
-	--color-bg-950-50: #12100ea6;
+	--color-bg-50: #cbced0;
+	--color-bg-100: #a6a9ab;
+	--color-bg-150: #919496;
+	--color-bg-200: #808284;
+	--color-bg-300: #696b6d;
+	--color-bg-400: #434648;
+	--color-bg-500: #333739;
+	--color-bg-600: #292d2f;
+	--color-bg-700: #222528;
+	--color-bg-800: #1e2123;
+	--color-bg-900: #171a1c;
+	--color-bg-950: #0f1112;
+	--color-bg-500-50: #33373980;
+	--color-bg-950-50: #0f1112a6;
 
 	/* Text: 400 is body text; 50 is for headings and emphasis. */
-	--color-text-50: #efedec;
-	--color-text-100: #efedec;
-	--color-text-200: #e5e4e2;
-	--color-text-300: #dcdad8;
-	--color-text-400: #cfcdcc;
-	--color-text-500: #b0aead;
-	--color-text-600: #b0aead;
-	--color-text-700: #aaa8a6;
-	--color-text-800: #9e9c9a;
-	--color-text-900: #8c8a89;
-	--color-text-950: #403d3a;
+	--color-text-50: #ebeef0;
+	--color-text-100: #ebeef0;
+	--color-text-200: #e2e4e6;
+	--color-text-300: #d8dbdd;
+	--color-text-400: #cbced0;
+	--color-text-500: #acafb1;
+	--color-text-600: #acafb1;
+	--color-text-700: #a6a9ab;
+	--color-text-800: #9a9d9f;
+	--color-text-900: #888b8d;
+	--color-text-950: #3b3e40;
 
 	/* Accent. 300, 500 and 600 are read as text; 400 and 700 sit behind white text. */
-	--color-primary-50: #faf1e0;
-	--color-primary-100: #faf1e0;
-	--color-primary-200: #ffdba6;
-	--color-primary-300: #ffdba6;
+	--color-primary-50: #faf1e1;
+	--color-primary-100: #faf1e1;
+	--color-primary-200: #e3c28b;
+	--color-primary-300: #e3c28b;
 	--color-primary-400: #905a00;
-	--color-primary-500: #ffbd4b;
-	--color-primary-600: #ffbd4b;
+	--color-primary-500: #d5a95c;
+	--color-primary-600: #d5a95c;
 	--color-primary-700: #9a620a;
 	--color-primary-800: #905a00;
-	--color-primary-900: #30240e;
-	--color-primary-950: #30240e;
-	--color-primary-400-10: #ffbd4b1a;
+	--color-primary-900: #2f2511;
+	--color-primary-950: #2f2511;
+	--color-primary-400-10: #d5a95c1a;
 	--color-primary-400-70: initial; /* Unset: it drew a glow around focused inputs. */
-	--color-primary-200-50: #ffdba680;
-	--color-primary-950-20: #30240e99;
+	--color-primary-200-50: #e3c28b80;
+	--color-primary-950-20: #2f251199;
 	--color-primary-text-100: #ffffff;
 
 	/* Type: IBM Plex throughout. build.py embeds upright text and code; the rest loads from the repository. */
@@ -58,7 +58,7 @@ html:root {
 	--sidebar-bg-hover: var(--color-bg-600);
 	--link-color: var(--color-primary-500);
 	--link-hover-color: var(--color-primary-300);
-	--selection-bg: #413114;
+	--selection-bg: #413319;
 	--selection-fg: var(--color-text-50);
 	--input-border: 1px solid var(--color-bg-400);
 	--input-border-focus: 1px solid var(--color-primary-500);
