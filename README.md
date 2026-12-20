@@ -9,7 +9,7 @@ Mid-century modernism for the working desk. A theme for [Thymer](https://thymer.
 In Thymer, go to **Settings → Theme → Add theme → Install from URL…** and paste:
 
 ```
-https://github.com/campfireshuffle/thymer-knurl
+https://github.com/knurl-theme/thymer
 ```
 
 To follow your system, choose Knurl Light and Knurl Dark, then set **Appearance** to **Auto**.
