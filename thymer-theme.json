@@ -19,16 +19,16 @@
       "css": "dark.css"
     },
     {
-      "id": "knurl-plywood-light",
-      "name": "Knurl Plywood Light",
+      "id": "knurl-brass-light",
+      "name": "Knurl Brass Light",
       "appearance": "light",
-      "css": "plywood-light.css"
+      "css": "brass-light.css"
     },
     {
-      "id": "knurl-plywood-dark",
-      "name": "Knurl Plywood Dark",
+      "id": "knurl-brass-dark",
+      "name": "Knurl Brass Dark",
       "appearance": "dark",
-      "css": "plywood-dark.css"
+      "css": "brass-dark.css"
     },
     {
       "id": "knurl-enamel-light",
@@ -43,16 +43,16 @@
       "css": "enamel-dark.css"
     },
     {
-      "id": "knurl-gouache-light",
-      "name": "Knurl Gouache Light",
+      "id": "knurl-patina-light",
+      "name": "Knurl Patina Light",
       "appearance": "light",
-      "css": "gouache-light.css"
+      "css": "patina-light.css"
     },
     {
-      "id": "knurl-gouache-dark",
-      "name": "Knurl Gouache Dark",
+      "id": "knurl-patina-dark",
+      "name": "Knurl Patina Dark",
       "appearance": "dark",
-      "css": "gouache-dark.css"
+      "css": "patina-dark.css"
     }
   ]
 }
