@@ -25,10 +25,10 @@ html:root {
 	--color-text-300: #e1e1e6;
 	--color-text-400: #d3d3d9;
 	--color-text-500: #b3b3b9;
-	--color-text-600: #adadb3;
-	--color-text-700: #a1a1a6;
-	--color-text-800: #98989d;
-	--color-text-900: #85858b;
+	--color-text-600: #b3b3b9;
+	--color-text-700: #adadb3;
+	--color-text-800: #a1a1a6;
+	--color-text-900: #8e8e94;
 	--color-text-950: #3a3a3d;
 
 	/* Accent. 300, 500 and 600 are read as text; 400 and 700 sit behind white text. */
