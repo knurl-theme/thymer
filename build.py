@@ -15,11 +15,12 @@ MAX_WEIGHT = 600
 LATIN = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
 LATIN_EXT = "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
 
-# Knurl Sans is IBM Plex Sans, cut to Latin and to weights 400-525. Its license reserves the name "Plex", so the copy is renamed.
+# Knurl Sans is Geist 1.900 (variable, upright and italic), limited to weights 400-525 and cut the same way:
+#   fontTools varLib.instancer Geist[wght].ttf wght=400:525, then pyftsubset as below
 # Knurl Mono is Geist Mono 1.900 (Regular, SemiBold and Italic), unhinted and cut to the same ranges:
 #   pyftsubset GeistMono-Regular.ttf --unicodes=<LATIN> --no-hinting --flavor=woff2
 # Eight variants leave room to embed only upright text and code. The other fonts load from this repository, at a fixed commit.
-FONTS_URL = "https://cdn.jsdelivr.net/gh/knurl-theme/thymer@44558e433bd2fe90272ccef8c35504fa623c71d3/fonts"
+FONTS_URL = "https://cdn.jsdelivr.net/gh/knurl-theme/thymer@da5d12b0686d49680867889b7b5c806b1c545e15/fonts"
 EMBEDDED = {"knurl-sans-latin", "knurl-mono-latin"}
 FACES = [
     ("Knurl Sans", "normal", f"100 {MAX_WEIGHT}", "knurl-sans-latin", LATIN),
