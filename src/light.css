@@ -50,7 +50,7 @@ html:root {
 	--color-primary-950-20: {tint}33;
 	--color-primary-text-100: {gray-23};
 
-	/* Type: IBM Plex throughout. build.py embeds upright text and code; the rest loads from the repository. */
+	/* Type: IBM Plex Sans for text, Geist Mono for code. build.py embeds upright text and code; the rest loads from the repository. */
 	--font-sans: "Knurl Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
 	--font-mono: "Knurl Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 	--font-weight-normal: 400;
@@ -74,4 +74,16 @@ html:root {
 	--radius-normal: 6px;
 	--button-radius: 8px;
 	--modal-radius: 14px;
+}
+
+/* Not a variable: Knurl Mono's stylistic sets, an alternate a and l (ss02, ss03) and round dots (ss08). Keyed to
+   the font's name, so no other font changes. */
+@font-feature-values "Knurl Mono" {
+	@styleset {
+		knurl: 2 3 8;
+	}
+}
+
+html:root {
+	font-variant-alternates: styleset(knurl);
 }
