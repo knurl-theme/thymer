@@ -2,12 +2,9 @@
 
 Mid-century modernism for the working desk. A theme for [Thymer](https://thymer.com), in light and dark.
 
-<a href="https://knurl-theme.github.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/poster-dark.webp">
-    <img src="docs/screenshots/poster-light.webp" alt="Thymer in Knurl Poster">
-  </picture>
-</a>
+[![Thymer in Knurl Poster, light and dark](https://knurl-theme.github.io/thymer/readme.webp)](https://knurl-theme.github.io/#thymer)
+
+[See all four themes](https://knurl-theme.github.io/#thymer)
 
 ## Install
 
