@@ -22,7 +22,7 @@ Choose a light and a dark theme. To follow your system, set **Appearance** to **
 ## Details
 
 - **Color.** Gray for surfaces and text. One color for links, selection and focus: Poster, Brass, Enamel or Patina. The colors come from the [Knurl palette](https://github.com/knurl-theme/palette).
-- **Type.** IBM Plex Sans for text and Geist Mono for code. Headings stay lighter than bold. Italics and extended Latin letters load from this repository when a note needs them.
+- **Type.** Geist for text and Geist Mono for code. Headings stay lighter than bold. Italics and extended Latin letters load from this repository when a note needs them.
 - **Updates.** Knurl sets only the variables in Thymer's [theme documentation](https://github.com/thymerapp/thymer-plugin-sdk/tree/main/examples/themes), so it should hold up as the app changes.
 
 ## Develop
@@ -31,4 +31,4 @@ Edit the files in `src` and run `python3 build.py`. The colors come from the [Kn
 
 ## License
 
-[MIT](LICENSE). IBM Plex is by IBM and Geist Mono is by Vercel, both under the SIL Open Font License ([Plex](fonts/OFL-Plex.txt), [Geist](fonts/OFL-Geist.txt)).
+[MIT](LICENSE). Geist and Geist Mono are by Vercel, under the [SIL Open Font License](fonts/OFL-Geist.txt).

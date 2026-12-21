@@ -49,7 +49,7 @@ html:root {
 	--color-primary-950-20: {tint}99;
 	--color-primary-text-100: #ffffff;
 
-	/* Type: IBM Plex Sans for text, Geist Mono for code. build.py embeds upright text and code; the rest loads from the repository. */
+	/* Type: Geist for text, Geist Mono for code. build.py embeds upright text and code; the rest loads from the repository. */
 	--font-sans: "Knurl Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
 	--font-mono: "Knurl Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 	--font-weight-normal: 400;
