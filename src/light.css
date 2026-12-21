@@ -75,15 +75,3 @@ html:root {
 	--button-radius: 8px;
 	--modal-radius: 14px;
 }
-
-/* Not a variable: Knurl Mono's stylistic sets, an alternate a and l (ss02, ss03) and round dots (ss08). Keyed to
-   the font's name, so no other font changes. */
-@font-feature-values "Knurl Mono" {
-	@styleset {
-		knurl: 2 3 8;
-	}
-}
-
-html:root {
-	font-variant-alternates: styleset(knurl);
-}

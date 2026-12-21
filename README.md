@@ -23,7 +23,7 @@ Choose a light and a dark theme. To follow your system, set **Appearance** to **
 
 - **Color.** Gray for surfaces and text. One color for links, selection and focus: Poster, Brass, Enamel or Patina. The colors come from the [Knurl palette](https://github.com/knurl-theme/palette).
 - **Type.** IBM Plex Sans for text and Geist Mono for code. Headings stay lighter than bold. Italics and extended Latin letters load from this repository when a note needs them.
-- **Updates.** Knurl sets only the variables in Thymer's [theme documentation](https://github.com/thymerapp/thymer-plugin-sdk/tree/main/examples/themes), plus one rule that turns on Geist Mono's stylistic sets, so it should hold up as the app changes.
+- **Updates.** Knurl sets only the variables in Thymer's [theme documentation](https://github.com/thymerapp/thymer-plugin-sdk/tree/main/examples/themes), so it should hold up as the app changes.
 
 ## Develop
 
